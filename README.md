@@ -64,6 +64,9 @@ ai-survival-study/
 │   └── README.md              # 트랙별 4주 커리큘럼 상세
 ├── claude/
 │   └── README.md              # Claude 교육 영상 · 공식 아카데미 자료 모음
+├── news/
+│   ├── README.md              # 일일 AI소식 브리핑 인덱스
+│   └── YYYY-MM-DD.md          # 날짜별 트랙별 브리핑 (예: 2026-11-28.md)
 ├── track-1-ai-agents/         # Track 1. AI 툴 & 에이전트 실습
 ├── track-2-shortform/         # Track 2. AI 숏폼 제작 실습
 ├── track-3-trading/           # Track 3. AI 트레이딩 실습
@@ -71,6 +74,7 @@ ai-survival-study/
 ```
 
 - 예습용 Claude 학습 자료(공식 아카데미·한국어 영상)는 [`claude/README.md`](claude/README.md)에 정리해 두었습니다.
+- 세 트랙에 맞춘 일일 AI소식 브리핑은 [`news/`](news/)에 날짜별로 쌓습니다. 최신 브리핑은 [2026-11-28](news/2026-11-28.md)입니다.
 - 각 트랙 폴더에는 주차별 실습 공간과 안내(`README.md`)가 있습니다.
 - 실습 결과물은 해당 트랙 폴더의 주차 폴더(`week1/` ~ `week4/`)에 올립니다.
 - 회차 기록·발표 자료는 `sessions/날짜-지역/`에 정리합니다.
