@@ -10,6 +10,7 @@ AI시대 생존 스터디 세 트랙(① AI 툴 & 에이전트 ② AI 숏폼 제
 
 | 날짜 | Track 1 · AI 툴 & 에이전트 | Track 2 · AI 숏폼 제작 | Track 3 · AI 트레이딩 자동화 |
 | --- | --- | --- | --- |
+| [2026-11-29](2026-11-29.md) | Anthropic Claude Ship 베타, n8n 3.4.0·3.4.1 프리릴리즈 | Kling 4.0 Artificial Analysis 첫 등재(이미지→영상 6위), Google Flow Veo 3.1 12/5 종료 | TradingView 공식 MCP 서버(베타), AI 백테스트 4대 함정 검증법 |
 | [2026-11-28](2026-11-28.md) | Anthropic MCP 업데이트(Skills·Tasks·Elicitation), n8n 2.50.3 | Google Veo 3.1 Ingredients-to-Video 세로형·업스케일 | LLM 트레이딩 논문 75편 감사, MetaTrader 5 베타 빌드 6360 |
 
 ## 이렇게 씁니다
