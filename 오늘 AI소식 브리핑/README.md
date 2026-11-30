@@ -10,6 +10,7 @@ AI시대 생존 스터디 세 트랙(① AI 툴 & 에이전트 ② AI 숏폼 제
 
 | 날짜 | Track 1 · AI 툴 & 에이전트 | Track 2 · AI 숏폼 제작 | Track 3 · AI 트레이딩 자동화 |
 | --- | --- | --- | --- |
+| [2026-12-01](2026-12-01.md) | Anthropic Claude Projects 리디자인 베타(Team·Enterprise, 12/9 Team 기본 활성화), Claude Code 2.1.332 MCP 서버 스킬 로드 | 2026 영상 모델 선택 기준(Seedance 2.5·Kling 4.0·Veo 3.1·Wan 3.0), 480p 드래프트 후 고화질 원칙 | TradeGate — AI 트레이딩 에이전트용 MCP 실행 방화벽(모의투자 전용) |
 | [2026-11-30](2026-11-30.md) | Anthropic Claude Apps 베타(아티팩트를 Mac·Windows 앱으로 설치) | Runway 연간 첫해 30% 추가 할인(월 $8.40부터), Kling 4.0 생성 25% 할인(11/30까지) | Moomoo AI 통합·Markdown API 레퍼런스(백테스트·주문 함수 분리) |
 | [2026-11-29](2026-11-29.md) | Anthropic Claude Ship 베타, n8n 3.4.0·3.4.1 프리릴리즈 | Kling 4.0 Artificial Analysis 첫 등재(이미지→영상 6위), Google Flow Veo 3.1 12/5 종료 | TradingView 공식 MCP 서버(베타), AI 백테스트 4대 함정 검증법 |
 | [2026-11-28](2026-11-28.md) | Anthropic MCP 업데이트(Skills·Tasks·Elicitation), n8n 2.50.3 | Google Veo 3.1 Ingredients-to-Video 세로형·업스케일 | LLM 트레이딩 논문 75편 감사, MetaTrader 5 베타 빌드 6360 |
