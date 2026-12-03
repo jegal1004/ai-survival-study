@@ -10,6 +10,7 @@ AI시대 생존 스터디 세 트랙(① AI 툴 & 에이전트 ② AI 숏폼 제
 
 | 날짜 | Track 1 · AI 툴 & 에이전트 | Track 2 · AI 숏폼 제작 | Track 3 · AI 트레이딩 자동화 |
 | --- | --- | --- | --- |
+| [2026-12-04](2026-12-04.md) | Baserow 3.0 MCP 서버 대규모 업그레이드(12/3) — ChatGPT·Claude·Cursor 플러그인으로 워크스페이스 검색·DB 관리·자동화 생성·앱 구축까지, 허용 액션 권한 세밀 제한 | Doubao Work에 Dreamina·단편 드라마 플러그인 통합(11/30 발표, 12/3 보도) — 대본을 샷 단위로 쪼개고 노드로 남겨 한 컷만 재촬영 | Prior Labs 'Autofit' 오픈소스(12/3) — Claude Code용, 교차검증 폴드·지표 잠금과 데이터 누수 차단으로 과최적화 방지 |
 | [2026-12-03](2026-12-03.md) | OpenAI 능동형 비서 에이전트 'dots' ChatGPT Plus·전 세계 확대(12/2) — 백그라운드 모니터링·선제 알림, 중요 실행 전 사용자 확인 | Seedance 3.0 AI 브라우저 워크스페이스(12/2) — 텍스트·사진·시작/끝 참조 프레임으로 숏폼, 다중 참조 일관성·비율·길이 사전 조절 | Fin-RSI(12/1) — LLM 금융 에이전트용 MCP/도구 스키마 통합·자기개선 라이브러리, 유효 프로그램 생성률 9.7%→29.2% |
 | [2026-12-02](2026-12-02.md) | Zapier 'Agent-Built Zaps' 퍼블릭 베타(12/1) — 에이전트가 MCP로 Zap 생성·자가 복구, 무료 계정 Pro 트라이얼 12/31까지·MCP 호출 1/5까지 무료 | Kling 4.0 네이티브 4K·10비트 HDR(Dolby Vision) 지원, 같은 날 CapCut ChatGPT 영상 플러그인 출시 | 오픈소스 Vibe-Trading(3.9만★) 로컬 검증 — 무료 시세로 백테스트 재현, 0.6B 모델 한계·7B 이상 필요 |
 | [2026-12-01](2026-12-01.md) | Anthropic Claude Projects 리디자인 베타(Team·Enterprise, 12/9 Team 기본 활성화), Claude Code 2.1.332 MCP 서버 스킬 로드 | 2026 영상 모델 선택 기준(Seedance 2.5·Kling 4.0·Veo 3.1·Wan 3.0), 480p 드래프트 후 고화질 원칙 | TradeGate — AI 트레이딩 에이전트용 MCP 실행 방화벽(모의투자 전용) |
